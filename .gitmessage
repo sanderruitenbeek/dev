@@ -1,0 +1,39 @@
+# Title: Summary, imperative, start upper case, don't end with a period
+# <type>(<scope>): <subject>
+# From https://github.com/saltstack-formulas/.github/blob/master/CONTRIBUTING.rst#id7
+# Type      Heading       Description                          Bump (default) Bump (custom)
+# build     Build system  Changes related to the build system  -
+# chore     Maintenance   Build process, aux tools + libs      -
+# ci        CI            Changes to the CI config             -
+# docs      Documentation Doc only changes                     -              0.0.1
+# feat      Features      A new feature                        0.1.0
+# fix       Bug fixes     A bug fix                            0.0.1
+# perf      Perf improv   A code change that improves perf     0.0.1
+# refactor  Code refactor A code change that is !fix !feat     -              0.0.1
+# revert    Reversions    A commit used to revert a previous   -              0.0.1
+# style     Style changes Changes that don't alter meaning     -              0.0.1
+# test      Testing       Adding missing or correcting tests   -              0.0.1
+#
+# No more than 50 chars. #### 50 chars is here:  #
+
+# Remember blank line between title and body.
+
+# Body: Explain *what* and *why* (not *how*). Include task ID (Jira issue).
+# Add BREAKING CHANGE: <explanation in paragraph format>. and bump the major version.
+# Wrap at 72 chars. ################################## which is here:  #
+
+
+# At the end: Include Co-authored-by for all contributors. 
+# Include at least one empty line before it. Format: 
+# Co-authored-by: name <user@users.noreply.github.com>
+#
+# How to Write a Git Commit Message:
+# https://chris.beams.io/posts/git-commit
+#
+# 1. Separate subject from body with a blank line
+# 2. Limit the subject line to 50 characters
+# 3. Capitalize the subject line
+# 4. Do not end the subject line with a period
+# 5. Use the imperative mood in the subject line
+# 6. Wrap the body at 72 characters
+# 7. Use the body to explain what and why vs. how

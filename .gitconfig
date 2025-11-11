@@ -1,0 +1,9 @@
+[user]
+	email = sander.ruitenbeek@topicus.nl
+	name = Sander Ruitenbeek
+	signingkey = DAE376507497D1E897A440C678025F6550F105EA
+[init]
+	defaultBranch = main
+[commit]
+	template = /home/sanderr/.gitmessage
+	gpgsign = true
